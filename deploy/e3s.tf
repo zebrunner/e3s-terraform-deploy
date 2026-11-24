@@ -86,6 +86,8 @@ resource "aws_instance" "e3s_server" {
     zbr_user = var.zebrunner.user
     zbr_pass = var.zebrunner.pass
 
+    router_api_access_key = var.router_api_access_key
+
     # db_dns      = aws_rds_cluster.aurora.endpoint
     remote_data   = true
     db_username   = var.remote_db.username

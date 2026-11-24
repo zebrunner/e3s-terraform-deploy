@@ -93,6 +93,7 @@ replace "ZEBRUNNER_ENV" ${env} "./properties/config.env"
 replace "AWS_LINUX_CAPACITY_PROVIDER" ${linux_capacityprovider} "./properties/router.env"
 replace "AWS_WIN_CAPACITY_PROVIDER" ${windows_capacityprovider} "./properties/router.env"
 replace "AWS_TARGET_GROUP" ${target_group} "./properties/router.env"
+replace "API_ACCESS_KEY" "${router_api_access_key}" "./properties/router.env"
 
 # scaler.env
 replace "LOST_TASK_COOLDOWN_TIMEOUT" "24h" "./properties/scaler.env"

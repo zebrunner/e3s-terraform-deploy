@@ -39,6 +39,8 @@ zebrunner = {
   pass = "pass"
 }
 
+router_api_access_key = "change_me"
+
 # Extra tags applied to every e3s resource, on top of Environment/Application/project/tf_managed.
 # Keys matching those built-in tags override them.
 extra_tags = {
