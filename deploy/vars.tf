@@ -134,6 +134,18 @@ variable "zebrunner" {
   }
 }
 
+variable "router_api_access_key" {
+  type        = string
+  sensitive   = true
+  nullable    = false
+  description = "API access key of the E3S router (API_ACCESS_KEY in router.env)"
+
+  validation {
+    condition     = var.router_api_access_key != ""
+    error_message = "router_api_access_key must not be empty."
+  }
+}
+
 variable "extra_tags" {
   type        = map(string)
   description = "Additional tags applied to all e3s resources. Keys matching the built-in tags (Environment, Application, project, tf_managed) override them"
