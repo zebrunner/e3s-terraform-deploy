@@ -14,7 +14,7 @@ Feel free to support the development with a [**donation**](https://www.paypal.co
 
 Linux based ECS optimized instance with embedded Zebrunner tuning for scalable and reliable browser images usage
 
-#### [Zebrunner Selenium Grid Agent - Windows](https://aws.amazon.com/marketplace/pp/prodview-wmwdyq54i36jy?sr=0-4&ref_=beagle&applicationId=AWSMPContessa)
+#### [Zebrunner Selenium Grid Agent - Windows](https://aws.amazon.com/marketplace/pp/prodview-w4gtw25cudgac?sr=0-2&ref_=ucaf&applicationId=AWSMPContessa)
 
 Windows based ECS optimized instance with embedded Zebrunner tuning for scalable and reliable browser images usage
 
